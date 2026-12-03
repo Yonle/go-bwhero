@@ -45,6 +45,7 @@ func process_anim(
 		"-loglevel", "warning",
 		"-f", format,
 		"-i", "pipe:0",
+		"-pix_fmt", "yuva420p",
 		"-vf", filters,
 		"-c:v", "libwebp",
 		"-loop", "0",
